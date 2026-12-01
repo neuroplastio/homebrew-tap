@@ -10,8 +10,8 @@
 # off (Ghostty's feed would replace it with Ghostty), so `brew upgrade`
 # updates it.
 cask "hottyterm" do
-  version "26.11.30-dev.b0fbb6d"
-  sha256 "ae468587e254384c8e9b9ee74e1cbbb8c6f7e68f2168fe1cc87ec3660c7956ff"
+  version "26.12.01-dev.bc2353e"
+  sha256 "df5fdb3018af19ac82cebcb4b0e9303bf9cec339e12aed6e711589d870af7431"
 
   url "https://github.com/neuroplastio/hottyterm/releases/download/#{version}/hottyterm-#{version}-macos-arm64.zip"
   name "hottyterm"
